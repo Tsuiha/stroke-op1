@@ -1,6 +1,6 @@
 # STroke-OP1 Build Guide
 
-基本的な組み立て手順は **SQOP1（SQueeze-OP1）** と同様です。あらかじめ以下のガイドをご確認ください。
+基本的な組み立て手順は **SQOP1（SQueeze-OP1）** と同様です。以下のガイドをご確認ください。
 
 - [SQueeze-OP1 Build Guide (PDF)](https://github.com/Tsuiha/squeeze-op1/blob/main/SQOP1_BuildGuide.pdf)
 
@@ -45,7 +45,7 @@
 
 ### 3. その他の組み立て
 
-これ以降の手順は SQOP1 と同様です。すべてのパーツを組み上げたら完成です。
+その他の手順は SQOP1 と同様です。すべてのパーツを組み上げたら完成です。
 
 ---
 
